@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Resume Downloads",
+  "version": "1.0.0",
+  "description": "Automatically resumes downloads that stop or fail with an error.",
+  "permissions": ["downloads", "storage", "alarms"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "Auto Resume Downloads",
+    "default_popup": "popup.html"
+  }
+}
